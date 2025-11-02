@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.table {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.element {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.element span {
+    font-size: 12px;
+    color: gray;
+}
+
+.element:hover {
+    background-color: #87ceeb;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Example colors by category */
+.hydrogen { background: #f4cccc; }
+.helium { background: #c9daf8; }
+.lithium { background: #d9ead3; }
+.beryllium { background: #fff2cc; }
+.boron { background: #ead1dc; }
+.carbon { background: #d0e0e3; }
+.nitrogen { background: #fce5cd; }
+.oxygen { background: #cfe2f3; }
+.fluorine { background: #ead1dc; }
+.neon { background: #d9d2e9; }
